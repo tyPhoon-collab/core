@@ -39,6 +39,7 @@ Karabiner-Elements の UI で設定保存すると、Home Manager が作る `~/.
 - `nixvim`
 - `yaziPlugins`
 - `hunk`
+- `koma`
 
 consumer は生の入力として `coreConfig` を渡します。repo 内の module は、評価後に正規化された `config.core` を参照します。
 
@@ -64,6 +65,8 @@ consumer は生の入力として `coreConfig` を渡します。repo 内の mod
 
 Home Manager では `(core + /home.nix)` を import し、`extraSpecialArgs` で runtime contract の引数を渡します。
 
+Darwin で `core.system.desktop` を有効にすると、`programs.koma` も有効になり共通設定が適用されます。ユーザー固有のエイリアスは consumer の `programs.koma.settings.aliases` に追加できます。
+
 Darwin で `core.system.desktop` を有効にすると、Home Manager は macOS のショートカット辞書全体を置き換えます。Nix にないショートカットの設定変更も次の activation で失われます。反映にはログアウトが必要な場合があります。
 
 nix-darwin 側で Homebrew を使う場合は、`modules/core.nix` と `modules/system/darwin-homebrew.nix` を同じ評価に import します。`darwin-homebrew.nix` は `config.core.brew.resolved` を `homebrew.*` に流します。
@@ -82,6 +85,7 @@ home-manager.lib.homeManagerConfiguration {
     nixvim = inputs.nixvim;
     yaziPlugins = inputs.yazi-plugins;
     hunk = inputs.hunk;
+    koma = inputs.koma;
   };
   modules = [
     ({ core, ... }: {
@@ -107,6 +111,7 @@ in
       nixvim = inputs.nixvim;
       yaziPlugins = inputs.yazi-plugins;
       hunk = inputs.hunk;
+      koma = inputs.koma;
     };
   };
 }

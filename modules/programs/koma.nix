@@ -1,0 +1,47 @@
+{
+  koma,
+  config,
+  lib,
+  pkgs,
+  ...
+}:
+{
+  imports = [ koma.homeModules.koma ];
+
+  config = lib.mkIf (pkgs.stdenv.hostPlatform.isDarwin && config.core.system.desktop) {
+    programs.koma = {
+      enable = true;
+      settings = {
+        layout = {
+          center_focused = "on-overflow";
+          gap = 8;
+        };
+        scale = {
+          terminal = 0.8;
+        };
+        aliases = {
+          zmx = ":terminal ~ zmx attach {}";
+          x = ":zmx {}";
+          ge = "https://gemini.google.com/app";
+          ch = "https://chatgpt.com";
+          gh = "https://github.com";
+        };
+        keybindings.global = {
+          "alt+left" = "focus_prev_koma";
+          "alt+right" = "focus_next_koma";
+          "alt+up" = "prev_sheet";
+          "alt+down" = "next_sheet";
+          "alt+shift+left" = "move_prev_koma";
+          "alt+shift+right" = "move_next_koma";
+          "alt+shift+up" = "move_prev_sheet";
+          "alt+shift+down" = "move_next_sheet";
+          "cmd+d" = "duplicate_koma";
+        };
+        terminal = {
+          session_prefixes = [ "zmx attach " ];
+          session_list_command = "zmx list --short";
+        };
+      };
+    };
+  };
+}

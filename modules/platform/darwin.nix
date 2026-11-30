@@ -8,6 +8,7 @@
   imports = [
     ../programs/aerospace.nix
     ../programs/karabiner.nix
+    ../programs/koma.nix
   ];
 
   config = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin {
