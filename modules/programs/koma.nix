@@ -14,15 +14,17 @@
       settings = {
         layout = {
           center_focused = "on-overflow";
-          gap = 8;
+          gap = 4;
         };
         scale = {
-          terminal = 0.8;
+          web = 0.8;
+          terminal = 0.6;
         };
         aliases = {
           zmx = ":terminal ~ zmx attach {}";
           x = ":zmx {}";
           ge = "https://gemini.google.com/app";
+          m = "https://mail.google.com/mail/u/0/#inbox";
           ch = "https://chatgpt.com";
           gh = "https://github.com";
         };
