@@ -18,7 +18,7 @@
         };
         scale = {
           web = 0.8;
-          terminal = 0.6;
+          terminal = 0.7;
         };
         aliases = {
           zmx = ":terminal ~ zmx attach {}";
@@ -38,6 +38,7 @@
           "alt+shift+up" = "move_prev_sheet";
           "alt+shift+down" = "move_next_sheet";
           "cmd+d" = "duplicate_koma";
+          "cmd+s" = "toggle_sheet_menu";
         };
         terminal = {
           session_prefixes = [ "zmx attach " ];
