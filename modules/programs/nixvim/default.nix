@@ -60,6 +60,9 @@
     };
 
     extraConfigLua = ''
+      -- Keep Org timestamps consistent across startup locales.
+      vim.cmd.language({ "time", "C" })
+
       local ime_group = vim.api.nvim_create_augroup("macos-ime-reset", { clear = true })
       local autoread_group = vim.api.nvim_create_augroup("autoread-checktime", { clear = true })
       local terminal_tabs = {}
