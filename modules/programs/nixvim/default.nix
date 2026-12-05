@@ -42,6 +42,7 @@
       splitbelow = true;
       splitright = true;
       undofile = true;
+      swapfile = false;
       breakindent = true;
       showmode = false;
       completeopt = "menuone,noselect,popup";
