@@ -2180,6 +2180,55 @@
                                 }
                             },
                             {
+                                "description": "w+r+s→ita",
+                                "type": "basic",
+                                "from": {
+                                    "simultaneous": [
+                                        { "key_code": "u" },
+                                        { "key_code": "i" },
+                                        { "key_code": "l" }
+                                    ],
+                                    "simultaneous_options": {
+                                        "key_up_when": "all"
+                                    }
+                                },
+                                "to": [
+                                    { "key_code": "i" },
+                                    { "key_code": "t" },
+                                    { "key_code": "a" },
+                                    { "key_code": "vk_none" }
+                                ],
+                                "conditions": [
+                                    {
+                                        "type": "input_source_if",
+                                        "input_sources": [
+                                            {
+                                                "input_source_id": "^com\\.google\\.inputmethod\\.Japanese\\.base$",
+                                                "input_mode_id": "^com\\.apple\\.inputmethod\\.Japanese$"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "type": "variable_unless",
+                                        "name": "tab_layer",
+                                        "value": 1
+                                    },
+                                    {
+                                        "type": "variable_unless",
+                                        "name": "eisuu_layer",
+                                        "value": 1
+                                    },
+                                    {
+                                        "type": "variable_unless",
+                                        "name": "kana_arrow_mode",
+                                        "value": 1
+                                    }
+                                ],
+                                "parameters": {
+                                    "basic.simultaneous_threshold_milliseconds": 50
+                                }
+                            },
+                            {
                                 "description": "o+e+i→oi",
                                 "type": "basic",
                                 "from": {
