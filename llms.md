@@ -71,7 +71,7 @@ Darwin で `core.system.desktop` を有効にすると、Home Manager は macOS 
 
 nix-darwin 側で Homebrew を使う場合は、`modules/core.nix` と `modules/system/darwin-homebrew.nix` を同じ評価に import します。`darwin-homebrew.nix` は `config.core.brew.resolved` を `homebrew.*` に流します。
 
-`modules/system/darwin-defaults.nix` と `modules/system/darwin-limits.nix` は必須ではありません。必要な host だけが import します。
+`modules/system/darwin-defaults.nix`、`modules/system/darwin-limits.nix`、`modules/system/darwin-nh-clean.nix` は必須ではありません。必要な host だけが import します。`darwin-nh-clean.nix` は root 権限の launchd daemon で `/nix/var/nix/profiles/system` の自動 GC を行い、`system.primaryUser` へ通知を送ります。
 
 ## Integration samples
 
@@ -127,6 +127,7 @@ nix-darwin Homebrew integration:
     (inputs.core + /modules/system/darwin-defaults.nix)
     # Optional per host:
     # (inputs.core + /modules/system/darwin-limits.nix)
+    # (inputs.core + /modules/system/darwin-nh-clean.nix)
   ];
 }
 ```

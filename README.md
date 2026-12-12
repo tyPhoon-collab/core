@@ -93,11 +93,12 @@ consumer 側で Homebrew まで統合する場合は、必要に応じて system
     (inputs.core + /modules/system/darwin-homebrew.nix)
     (inputs.core + /modules/system/darwin-defaults.nix)
     (inputs.core + /modules/system/darwin-limits.nix)
+    (inputs.core + /modules/system/darwin-nh-clean.nix)
   ];
 }
 ```
 
-`darwin-homebrew.nix` は `config.core.brew.resolved` を `homebrew.*` に流し込みます。`darwin-defaults.nix` と `darwin-limits.nix` は必要なホストだけで import します。
+`darwin-homebrew.nix` は `config.core.brew.resolved` を `homebrew.*` に流し込みます。`darwin-defaults.nix`、`darwin-limits.nix`、`darwin-nh-clean.nix` は必要なホストだけで import します。
 
 ## ドキュメント方針
 
