@@ -80,7 +80,7 @@ let
     W = {
       enable = true;
       monitor = "1";
-      appIds = [ "dev.nekonata.denbrowser" ];
+      appIds = [ "dev.nekonata.koma" ];
     };
   };
 
