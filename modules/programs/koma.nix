@@ -23,10 +23,12 @@
         aliases = {
           zmx = ":terminal ~ zmx attach {}";
           x = ":zmx {}";
+          y = ":terminal yazi";
           ge = "https://gemini.google.com/app";
           m = "https://mail.google.com/mail/u/0/#inbox";
           ch = "https://chatgpt.com";
           gh = "https://github.com";
+          cal = "https://calendar.google.com";
           copy-urls = ":run koma list --json | jq -r '.komas[].url // empty' | pbcopy";
           resize-all = ":run koma resize --all --width {}";
         };
