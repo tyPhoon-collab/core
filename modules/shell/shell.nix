@@ -11,12 +11,7 @@ let
   '';
   defaultAliases = {
     b = "bat";
-    bru = "brew update";
-    brg = "brew upgrade";
     cx = "codex --no-daemon";
-    cxluna = "cx --model gpt-6-luna";
-    cxterra = "cx --model gpt-6.1-terra";
-    cxsol = "cx --model gpt-6.1-sol";
     hd = "leaf diff";
     lg = "lazygit";
     j = "just";
