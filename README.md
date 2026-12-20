@@ -43,7 +43,6 @@ extraSpecialArgs = {
   };
   nixvim = inputs.nixvim;
   yaziPlugins = inputs.yazi-plugins;
-  hunk = inputs.hunk;
   koma = inputs.koma;
 };
 ```
@@ -62,7 +61,7 @@ Home Manager module から import します。
 }
 ```
 
-`home.nix` が前提にする主な引数は `username`、`homeDirectory`、`coreConfig`、`nixvim`、`yaziPlugins`、`hunk`、`koma` です。
+`home.nix` が前提にする主な引数は `username`、`homeDirectory`、`coreConfig`、`nixvim`、`yaziPlugins`、`koma` です。
 
 ## 設定
 

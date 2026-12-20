@@ -43,15 +43,15 @@
           {
             key = "<c-t>";
             context = "files";
-            command = "hunk diff HEAD";
-            description = "Review all changes with Hunk";
+            command = "leaf diff";
+            description = "Review all changes with Leaf";
             output = "terminal";
           }
           {
             key = "<c-t>";
             context = "commits, commitFiles";
-            command = "hunk show {{.SelectedCommit.Hash}}";
-            description = "Review commit with Hunk";
+            command = "leaf diff {{.SelectedCommit.Hash}}^..{{.SelectedCommit.Hash}}";
+            description = "Review commit with Leaf";
             output = "terminal";
           }
         ];

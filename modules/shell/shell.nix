@@ -17,10 +17,7 @@ let
     cxluna = "cx --model gpt-6-luna";
     cxterra = "cx --model gpt-6.1-terra";
     cxsol = "cx --model gpt-6.1-sol";
-    hd = "hunk diff";
-    hdm = "hunk diff main";
-    hdH = "hunk diff HEAD";
-    hs = "hunk show";
+    hd = "leaf diff";
     lg = "lazygit";
     j = "just";
     la = "eza -a";

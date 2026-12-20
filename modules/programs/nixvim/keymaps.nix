@@ -314,8 +314,8 @@ _: {
     {
       mode = "n";
       key = "<leader>H";
-      action.__raw = ''function() core_open_terminal_tab("hunk", "hunk diff HEAD --watch") end'';
-      options.desc = "Hunk Review";
+      action.__raw = ''function() core_open_terminal_tab("leaf-diff", "leaf diff") end'';
+      options.desc = "Leaf Diff Review";
     }
     {
       mode = "n";
@@ -333,7 +333,7 @@ _: {
           path = vim.uv.fs_realpath(path) or vim.fn.fnamemodify(path, ":p")
 
           if ft == "markdown" then
-            core_open_terminal_tab("leaf:" .. path, { "leaf", path })
+            core_open_terminal_tab("leaf:" .. path, { "leaf", "open", path })
           elseif ft == "html" then
             local den = vim.fn.executable("den") == 1 and "den" or "/Applications/Den Browser.app/Contents/MacOS/den"
             if vim.fn.executable(den) ~= 1 then
