@@ -21,6 +21,7 @@
         pull.rebase = true;
         push.autoSetupRemote = true;
         merge.conflictStyle = "zdiff3";
+        merge.ff = "only";
         url."git@github.com:".insteadOf = "https://github.com/";
       };
     };
