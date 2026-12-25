@@ -16,10 +16,6 @@
           center_focused = "on-overflow";
           gap = 4;
         };
-        scale = {
-          web = 0.8;
-          terminal = 0.7;
-        };
         aliases = {
           zmx = ":terminal ~ zmx attach {}";
           x = ":zmx {}";
