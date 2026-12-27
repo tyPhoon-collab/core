@@ -191,8 +191,6 @@
           lspBuf.K = "hover";
           diagnostic = {
             "<leader>cd" = "open_float";
-            "[d" = "goto_prev";
-            "]d" = "goto_next";
           };
           extra = [
             {
@@ -206,24 +204,6 @@
               key = "gd";
               action.__raw = "function() vim.lsp.buf.definition() end";
               options.desc = "Goto Definition";
-            }
-            {
-              mode = "n";
-              key = "grr";
-              action.__raw = "function() vim.lsp.buf.references() end";
-              options.desc = "References";
-            }
-            {
-              mode = "n";
-              key = "gri";
-              action.__raw = "function() vim.lsp.buf.implementation() end";
-              options.desc = "Goto Implementation";
-            }
-            {
-              mode = "n";
-              key = "grt";
-              action.__raw = "function() vim.lsp.buf.type_definition() end";
-              options.desc = "Goto Type Definition";
             }
           ];
         };
@@ -259,7 +239,6 @@
       [
         "web-devicons"
         "gitsigns"
-        "todo-comments"
         "trouble"
         "yazi"
       ]

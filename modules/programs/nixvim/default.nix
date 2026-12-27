@@ -76,7 +76,7 @@
         end
 
         vim.cmd("tabnew")
-        vim.fn.termopen(command)
+        vim.fn.jobstart(command, { term = true })
         local buf = vim.api.nvim_get_current_buf()
         local win = vim.api.nvim_get_current_win()
         tab = vim.api.nvim_get_current_tabpage()

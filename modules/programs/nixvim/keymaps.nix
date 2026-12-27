@@ -140,6 +140,12 @@ _: {
     }
     {
       mode = "n";
+      key = "<leader>E";
+      action.__raw = "function() vim.cmd('Neotree reveal') end";
+      options.desc = "Explorer Reveal";
+    }
+    {
+      mode = "n";
       key = "<leader>ff";
       action.__raw = "function() require('fzf-lua').files({ hidden = true, no_ignore = true }) end";
       options.desc = "Find Files";
