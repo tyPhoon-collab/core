@@ -4,10 +4,10 @@ pre-commit:
     diff-check:
       run: git diff --cached --check
     karabiner-lint:
-      glob: "files/karabiner/karabiner.json"
+      glob: "{files/karabiner/base.json,modules/programs/karabiner/*.nix}"
       run: just karabiner::lint
     karabiner-simultaneous:
-      glob: "files/karabiner/karabiner.json"
+      glob: "{files/karabiner/base.json,modules/programs/karabiner/*.nix}"
       run: just karabiner::check-simultaneous
     nix-fmt:
       priority: 1
