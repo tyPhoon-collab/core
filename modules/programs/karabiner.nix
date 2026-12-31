@@ -10,6 +10,9 @@ let
 in
 {
   config = lib.mkIf cfg.enable {
-    xdg.configFile."karabiner/karabiner.json".source = karabinerJson;
+    xdg.configFile."karabiner/karabiner.json" = {
+      source = karabinerJson;
+      force = true;
+    };
   };
 }
