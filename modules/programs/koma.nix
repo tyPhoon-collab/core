@@ -18,6 +18,7 @@
         };
         aliases = {
           zmx = ":terminal ~ zmx attach {}";
+          zmx-new = ":terminal ~ zmx attach {profile_id}-{sheet_id}-{koma_id}";
           x = ":zmx {}";
           y = ":terminal yazi";
           ge = "https://gemini.google.com/app";
@@ -39,6 +40,7 @@
           "alt+shift+down" = "move_next_sheet";
           "cmd+d" = "duplicate_koma";
           "cmd+s" = "toggle_sheet_menu";
+          "cmd+shift+t" = ":zmx-new";
         };
         terminal = {
           session_prefixes = [ "zmx attach " ];
