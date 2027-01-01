@@ -1074,4 +1074,17 @@ map mkTk [
       "u"
     ];
   }
+  {
+    desc = "m+j→miru";
+    from = [
+      "comma"
+      "period"
+    ];
+    to = [
+      "m"
+      "i"
+      "r"
+      "u"
+    ];
+  }
 ]
