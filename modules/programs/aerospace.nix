@@ -30,21 +30,15 @@ let
     };
     "4" = {
       enable = true;
-      monitor = "1";
+      monitor = "2";
     };
     "5" = {
       enable = true;
-      monitor = [
-        "3"
-        "1"
-      ];
+      monitor = "2";
     };
     "6" = {
       enable = true;
-      monitor = [
-        "3"
-        "2"
-      ];
+      monitor = "2";
     };
     "7" = {
       enable = true;
@@ -52,34 +46,52 @@ let
     };
     "8" = {
       enable = true;
-      monitor = "2";
+      monitor = [
+        "3"
+        "1"
+      ];
     };
     "9" = {
       enable = true;
-      monitor = "2";
+      monitor = [
+        "3"
+        "1"
+      ];
     };
     "0" = {
       enable = true;
-      monitor = "2";
+      monitor = [
+        "3"
+        "1"
+      ];
     };
     D = {
       enable = true;
-      monitor = "2";
+      monitor = [
+        "3"
+        "1"
+      ];
       appIds = [ "com.hnc.Discord" ];
     };
     O = {
       enable = true;
-      monitor = "2";
+      monitor = [
+        "3"
+        "1"
+      ];
       appIds = [ "md.obsidian" ];
     };
     T = {
       enable = true;
-      monitor = "1";
+      monitor = [
+        "3"
+        "1"
+      ];
       appIds = [ "com.mitchellh.ghostty" ];
     };
     W = {
       enable = true;
-      monitor = "1";
+      monitor = "2";
       appIds = [ "dev.nekonata.koma" ];
     };
   };
