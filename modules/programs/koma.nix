@@ -26,6 +26,7 @@
           ch = "https://chatgpt.com";
           gh = "https://github.com";
           cal = "https://calendar.google.com";
+          ns = ":run koma sheet new --focus '{}'";
           copy-urls = ":run koma list --json | jq -r '.komas[].url // empty' | pbcopy";
           resize-all = ":run koma resize --all --width {}";
         };
